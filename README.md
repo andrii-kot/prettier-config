@@ -1,7 +1,6 @@
 # @andrii-kot/prettier-config
 
-Opinionated Prettier configuration
-customized for personal and project-specific needs by **Andrii Kotsiuba**.
+An opinionated Prettier configuration customized for personal and project-specific needs by **Andrii Kotsiuba**.
 
 ---
 
@@ -15,19 +14,30 @@ customized for personal and project-specific needs by **Andrii Kotsiuba**.
 
 ---
 
+## Requirements
+
+- Node.js >= 18
+- Prettier >= 3
+
 ## 📦 Installation
 
 Install Prettier and the config:
 
 ```bash
-npm install -D prettier @andrii-kot/prettier-config
+npm install -D prettier git+https://github.com/andrii-kot/prettier-config.git
+```
+
+or
+
+```bash
+npm install -D github:andrii-kot/prettier-config
 ```
 
 ---
 
 ## ⚙️ Usage
 
-Create a `prettier.config.js` file in your project:
+Create a `prettier.config.mjs` file in your project:
 
 ```js
 export { default } from "@andrii-kot/prettier-config";
